@@ -1,0 +1,196 @@
+#question-text-block
+{
+    background-color: #f8f8f8; /* Более светлый фон для выделения */
+}
+
+/* Отступы для текста вопроса и его рамка */
+.ui-ctl.ui-ctl-textbox.ui-ctl-block
+{
+    padding: 0; /* Убираем внутренний отступ, так как его будет давать .section-card и .card-body */
+    width: 100%; /* Растягиваем контейнер на всю доступную ширину */
+}
+
+/* Гарантируем, что текстовое поле вопроса растягивается на всю ширину, как и эталонный ответ */
+#question-text-block .ui-ctl-wrap
+{
+    width: 100%;
+}
+
+#question-text-block .ui-ctl-wrap .ui-ctl-element
+{
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Отступ между блоком выбора типа вопроса и следующим заголовком */
+.ui-ctl.ui-ctl-after-icon.ui-ctl-dropdown.ui-ctl-block
+{
+    width: 100%; /* Убедимся, что занимает всю доступную ширину */
+    margin-left: 0; /* Прижмем к левому краю */
+    padding: 0; /* Убираем внутренний отступ */
+}
+
+/* Отступ между ui-form-section-header и ui-ctl-row option-row mb-2 */
+.ui-form-section-header
+{
+    margin-top: 0px; /* Отступ сверху для заголовков секций */
+    margin-bottom: var(--spt-spacing-md, 15px); /* Отступ снизу для заголовков секций */
+}
+
+/* Стили для блоков вариантов ответов */
+.option-row
+{
+    display: flex;
+    flex-direction: column; /* Располагаем элементы вертикально */
+    margin-bottom: var(--spt-spacing-md, 15px); /* Увеличиваем отступ между блоками */
+    border: 1px solid var(--spt-color-border-medium, #e0e0e0); /* Более тонкая рамка */
+    background-color: #f9f9f9; /* Светлый фон */
+    padding: var(--spt-spacing-sm, 10px); /* Внутренние отступы */
+    border-radius: var(--spt-radius-sm, 4px); /* Немного скруглим углы */
+}
+
+/* Отступ под полем ввода текста варианта */
+.option-row .ui-ctl-textarea.ui-ctl-block
+{
+    margin-bottom: var(--spt-spacing-md, 15px); /* Отступ под текстовым полем */
+}
+
+/* Группа чекбокса и кнопки */
+.option-controls-group
+{
+    display: flex;
+    flex-direction: column; /* Располагаем чекбокс и кнопку вертикально */
+}
+
+/* Отступ под чекбоксом */
+.option-row .ui-ctl-checkbox
+{
+    margin-right: 0; /* Сбрасываем горизонтальный отступ */
+    margin-bottom: var(--spt-spacing-sm, 10px); /* Отступ под чекбоксом */
+    flex-shrink: 0;
+    display: flex;
+    align-items: flex-start;
+}
+
+/* Увеличиваем ширину и высоту поля ввода текста варианта */
+.option-row .ui-ctl-textarea .ui-ctl-element
+{
+    overflow-y: hidden; /* Добавляем для автоматического растяжения */
+    resize: vertical; /* Добавляем возможность ручного растяжения по вертикали */
+    padding-top: 8px;
+    padding-bottom: 8px;
+    text-align: left !important;
+    vertical-align: top !important;
+    box-sizing: border-box; /* Включаем padding и border в общие размеры */
+    width: 100%; /* Занимаем всю доступную ширину родителя */
+}
+
+.option-row .ui-ctl-w50
+{
+    flex-shrink: 0; /* Предотвращаем сжатие */
+    width: auto; /* Ширина определяется содержимым */
+}
+
+/* Размещение текста "Верный" справа от чекбокса */
+.ui-ctl-checkbox .ui-ctl-label-ext
+{
+    display: flex;
+    align-items: center; /* Выравнивание по центру */
+}
+
+.ui-ctl-checkbox .ui-ctl-label-text
+{
+    margin-left: 5px; /* Отступ от чекбокса */
+}
+
+/* Стили для ui-form-row (как в test.edit) */
+.ui-form-row
+{
+    margin-bottom: var(--spt-spacing-md, 15px);
+    display: flex;
+    flex-direction: column;
+}
+
+.ui-form-row:last-child
+{
+    margin-bottom: 0;
+}
+
+.ui-form-label
+{
+    margin-bottom: var(--spt-spacing-xs, 8px);
+}
+
+.ui-form-label .ui-ctl-label-text
+{
+    font-weight: 500;
+    color: #525c69;
+    font-size: 14px;
+}
+
+.ui-form-field
+{
+    width: 100%;
+}
+
+.ui-form-field .ui-ctl-full-width
+{
+    width: 100%;
+}
+
+/* Стили для поля "Эталонный ответ (для FREE)" */
+#reference-answer-container .ui-ctl-textarea.ui-ctl-block .ui-ctl-element,
+#validation-rules-container .ui-ctl-textarea.ui-ctl-block .ui-ctl-element
+{
+    min-height: 60px; /* Минимальная высота для 2-3 строк */
+    overflow-y: hidden; /* Скрываем полосу прокрутки */
+    resize: vertical !important; /* Разрешаем ручное изменение размера по вертикали */
+    width: 100%; /* Занимаем всю доступную ширину */
+    box-sizing: border-box; /* Включаем padding и border в общие размеры */
+    padding-top: 8px; /* Выравнивание текста сверху */
+    padding-bottom: 8px; /* Выравнивание текста снизу */
+    vertical-align: top !important; /* Выравнивание текста сверху */
+}
+
+/* Добавляем padding-bottom для EasyMDE CodeMirror, чтобы курсор не был под формой */
+.EasyMDEContainer .CodeMirror-scroll
+{
+    padding-bottom: 30px !important;
+}
+
+/* Стили для чекбокса "Обязательный вопрос" в заголовке */
+.spt-required-checkbox-header
+{
+    display: inline-flex;
+    align-items: center;
+    margin-left: 15px;
+    padding: 6px 12px;
+    background-color: #f5f5f5;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+}
+
+.spt-required-label
+{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    margin: 0;
+}
+
+.spt-required-label .ui-ctl-element
+{
+    margin-right: 8px;
+}
+
+.spt-required-label .ui-ctl-label-text
+{
+    font-size: 13px;
+    font-weight: 500;
+    color: #525c69;
+}
+
+/* Fix: предотвращаем выступание .ui-btn-text-inner за границы кнопки */
+.ui-btn.--air {
+    overflow: hidden;
+}

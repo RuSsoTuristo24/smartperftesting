@@ -1,0 +1,297 @@
+/* Markdown стили */
+#question-text h1,
+#question-text h2,
+#question-text h3 {
+    margin-top: 1.5em;
+    margin-bottom: 0.8em;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+#question-text h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 0.3em;
+}
+
+#question-text h2 {
+    font-size: 1.5em;
+    border-bottom: 1px solid #e1e4e8;
+    padding-bottom: 0.3em;
+}
+
+#question-text h3 {
+    font-size: 1.25em;
+}
+
+#question-text p {
+    margin-bottom: 1em;
+    line-height: 1.6;
+}
+
+#question-text ul,
+#question-text ol {
+    margin-left: 2em;
+    margin-bottom: 1em;
+    line-height: 1.6;
+}
+
+#question-text li {
+    margin-bottom: 0.4em;
+}
+
+/* Прогрессбар вопросов */
+.question-progress-bar {
+    display: flex;
+    gap: var(--spt-spacing-xs, 3px);
+    flex-wrap: wrap;
+    padding: var(--spt-spacing-xs, 8px) 0;
+    border-bottom: 1px solid #e1e4e8;
+    margin-bottom: var(--spt-spacing-md, 16px);
+    align-items: center;
+}
+.question-progress-bar .ui-system-label {
+    cursor: pointer;
+}
+
+/* Блоки кода */
+#question-text pre {
+    background: #f6f8fa;
+    border: 1px solid #e1e4e8;
+    border-left: 3px solid #0969da;
+    border-radius: 6px;
+    padding: var(--spt-spacing-md, 16px);
+    overflow-x: auto;
+    font-size: 0.9em;
+    line-height: 1.45;
+    margin: 1em 0;
+}
+
+#question-text pre code {
+    background: transparent;
+    border: none;
+    padding: 0;
+    font-family: 'Courier New', 'Consolas', monospace;
+}
+
+/* Инлайн-код */
+#question-text code {
+    background: #f6f8fa;
+    border: 1px solid #e1e4e8;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: 'Courier New', 'Consolas', monospace;
+    font-size: 0.9em;
+}
+
+/* Цитаты */
+#question-text blockquote {
+    margin: 1em 0;
+    padding: 0.5em 1em;
+    border-left: 4px solid #dfe2e5;
+    background: #f6f8fa;
+    color: #6a737d;
+}
+
+/* Таблицы */
+#question-text table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1em 0;
+}
+
+#question-text table th,
+#question-text table td {
+    border: 1px solid #dfe2e5;
+    padding: var(--spt-spacing-xs, 8px) var(--spt-spacing-sm, 12px);
+}
+
+#question-text table th {
+    background: #f6f8fa;
+    font-weight: 600;
+}
+
+/* Горизонтальная линия */
+#question-text hr {
+    border: none;
+    border-top: 2px solid #e1e4e8;
+    margin: 2em 0;
+}
+
+/* Сворачиваемые блоки кода */
+.code-block-collapsible {
+    margin: 1em 0;
+}
+
+.code-block-collapsible .code-content {
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        max-height: 0;
+    }
+    to {
+        opacity: 1;
+        max-height: 2000px;
+    }
+}
+
+/* Подсветка синтаксиса (дополнительные стили для Prism) */
+#question-text pre[class*="language-"] {
+    margin: 1em 0;
+    /* Убираем ограничение по высоте и внутренний вертикальный скролл,
+       чтобы блоки кода могли разворачиваться на всю высоту содержимого */
+    max-height: none;
+    overflow-y: visible;
+}
+
+#question-text code[class*="language-"] {
+    font-size: 0.85em;
+}
+
+/* Улучшенная читаемость для длинных блоков:
+   внутренний скролл отключен, чтобы код разворачивался полностью,
+   прокручивается только страница */
+.code-content pre {
+    max-height: none;
+    overflow-y: visible;
+}
+
+/* Уменьшенные отступы для более компактного отображения теста */
+#test-start-screen .alert {
+    margin-bottom: var(--spt-spacing-md, 16px);
+}
+
+#test-question-screen #question-text {
+    margin-bottom: var(--spt-spacing-md, 16px) !important;
+}
+
+#test-question-screen #question-options {
+    margin-bottom: var(--spt-spacing-md, 16px) !important;
+}
+
+#test-question-screen .mt-3 {
+    margin-top: var(--spt-spacing-sm, 12px) !important;
+}
+
+/* Курсор для спойлеров в результатах */
+.cursor-pointer {
+    cursor: pointer;
+    user-select: none;
+}
+
+.cursor-pointer:hover {
+    opacity: 0.8;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    #question-text h1 {
+        font-size: 1.5em;
+    }
+    
+    #question-text h2 {
+        font-size: 1.3em;
+    }
+    
+    #question-text h3 {
+        font-size: 1.1em;
+    }
+    
+    #question-text pre {
+        font-size: 0.8em;
+        padding: var(--spt-spacing-sm, 12px);
+    }
+}
+
+/* Стили для HTML <details> (ручные спойлеры) */
+#question-text details {
+    margin: 1em 0;
+    padding: var(--spt-spacing-sm, 12px);
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    background: #f6f8fa;
+}
+
+#question-text details summary {
+    cursor: pointer;
+    font-weight: 600;
+    padding: var(--spt-spacing-xs, 8px);
+    user-select: none;
+    color: #0969da;
+}
+
+#question-text details summary:hover {
+    background: #eaeef2;
+    border-radius: 4px;
+}
+
+#question-text details[open] summary {
+    margin-bottom: var(--spt-spacing-sm, 12px);
+    border-bottom: 1px solid #d0d7de;
+}
+
+#question-text details pre {
+    margin-top: var(--spt-spacing-sm, 12px);
+}
+
+/* Стили для таймера */
+#timer-display {
+    display: flex !important; /* Flexbox для центрирования */
+    align-items: center; /* Вертикальное центрирование */
+    justify-content: center; /* Горизонтальное центрирование */
+    min-width: 60px; /* Минимальная ширина для вывода времени */
+    font-size: 1rem;
+    padding: 0.5em 0.8em;
+    background-color: transparent; /* Прозрачный фон */
+    color: #6c757d; /* Серый текст */
+    border: 1px solid #dee2e6; /* Светлая рамка */
+    border-radius: 0.25rem; /* Закругленные углы */
+}
+
+/* Стили для внутренних элементов ui.countdown */
+#timer-display .ui-countdown {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+#timer-display .ui-countdown__time {
+    text-align: center;
+    display: inline-block;
+    width: 100%;
+    line-height: 1;
+}
+
+/* Стили для подписей статуса вопроса */
+.spt-question-status-success {
+    color: #155724;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.spt-question-status-failed {
+    color: #721c24;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.answer-result {
+    flex-direction: column;
+}
+.answer-result .ui-alert-message {
+    display: flex;
+    gap: 1em;
+}
+
+button:focus {
+    outline: none;
+}
+
+/* Fix: предотвращаем выступание .ui-btn-text-inner за границы кнопки */
+.ui-btn.--air {
+    overflow: hidden;
+}

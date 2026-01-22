@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__chrome-devtools__take_snapshot",
+      "mcp__chrome-devtools__click",
+      "mcp__chrome-devtools__fill",
+      "mcp__chrome-devtools__wait_for",
+      "mcp__chrome-devtools__navigate_page",
+      "mcp__chrome-devtools__list_console_messages",
+      "mcp__chrome-devtools__list_network_requests",
+      "WebFetch(domain:docs.1c-bitrix.ru)",
+      "Bash(sshpass:*)",
+      "Bash(ssh:*)",
+      "Bash(powershell -Command \"ssh -o StrictHostKeyChecking=no root@127.0.0.1 ''echo SSH_OK''\")",
+      "Bash(powershell -Command \"ssh -o StrictHostKeyChecking=no root@127.0.0.1 ''cat /etc/wsl.conf 2>/dev/null || echo FILE_NOT_FOUND''\")",
+      "Bash(powershell -Command \"ssh -o StrictHostKeyChecking=no root@127.0.0.1 ''systemctl is-system-running; systemctl --failed''\")",
+      "Bash(powershell -Command \"ssh -o StrictHostKeyChecking=no root@127.0.0.1 ''systemctl status sshd httpd nginx php-fpm mariadb --no-pager 2>&1 | head -80''\")",
+      "Bash(powershell -Command:*)",
+      "Bash(copy /Y \"C:\\\\bitrix_repos\\\\www\\\\local\\\\modules\\\\smartperftesting\\\\install\\\\components\\\\smartperftesting\\\\test.edit\\\\templates\\\\.default\\\\script.js\" \"C:\\\\bitrix_repos\\\\www\\\\local\\\\components\\\\smartperftesting\\\\test.edit\\\\templates\\\\.default\\\\script.js\")",
+      "Bash(copy /Y \"C:\\\\bitrix_repos\\\\www\\\\local\\\\modules\\\\smartperftesting\\\\install\\\\components\\\\smartperftesting\\\\question.edit\\\\templates\\\\.default\\\\script.js\" \"C:\\\\bitrix_repos\\\\www\\\\local\\\\components\\\\smartperftesting\\\\question.edit\\\\templates\\\\.default\\\\script.js\")",
+      "Bash(copy /Y \"C:\\\\bitrix_repos\\\\www\\\\local\\\\modules\\\\smartperftesting\\\\install\\\\components\\\\smartperftesting\\\\question.edit\\\\templates\\\\.default\\\\template.php\" \"C:\\\\bitrix_repos\\\\www\\\\local\\\\components\\\\smartperftesting\\\\question.edit\\\\templates\\\\.default\\\\template.php\")",
+      "Bash(copy:*)",
+      "mcp__chrome-devtools__list_pages",
+      "mcp__chrome-devtools__get_network_request",
+      "mcp__chrome-devtools__evaluate_script",
+      "mcp__chrome-devtools__new_page",
+      "mcp__chrome-devtools__select_page",
+      "mcp__chrome-devtools__close_page",
+      "mcp__chrome-devtools__take_screenshot",
+      "WebSearch",
+      "WebFetch(domain:bitrix24.github.io)"
+    ]
+  }
+}

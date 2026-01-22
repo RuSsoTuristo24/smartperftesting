@@ -1,0 +1,448 @@
+body .page__workarea
+{
+    max-width: none !important;
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+#questions-list
+{
+    margin-top: var(--spt-spacing-md, 16px);
+}
+
+#questions-list .ui-tile-box
+{
+    margin-bottom: var(--spt-spacing-sm, 10px);
+    border: 1px solid var(--spt-color-border-medium, #e0e0e0);
+    border-radius: var(--spt-radius-sm, 4px);
+    transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#questions-list .ui-tile-box:hover
+{
+    background-color: rgba(82, 179, 217, 0.05);
+    border-color: rgba(82, 179, 217, 0.3);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+#questions-list .ui-tile-box-inner
+{
+    padding: var(--spt-spacing-sm, 12px);
+}
+
+#questions-list .ui-tile-box-header
+{
+    display: flex;
+    align-items: center;
+}
+
+#questions-list .ui-tile-box-counter
+{
+    display: flex;
+    align-items: center; /* Vertically center the label within the counter div */
+    min-height: 40px; /* Ensure it has some minimum height, adjust as needed */
+}
+
+#questions-list .ui-tile-box-counter .ui-label-inner
+{
+    padding-top: var(--spt-spacing-xs, 8px); /* Increase vertical padding */
+    padding-bottom: var(--spt-spacing-xs, 8px); /* Increase vertical padding */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#questions-list .ui-tile-box-text-content
+{
+    margin-left: var(--spt-spacing-sm, 12px);
+}
+
+#questions-list .ui-tile-box-subtitle
+{
+    margin-top: 5px;
+}
+
+#questions-list .ui-tile-box-controls
+{
+    display: flex;
+    flex-direction: column; /* Stack button groups vertically */
+    align-items: flex-start; /* Align items to the left */
+    margin-top: var(--spt-spacing-sm, 12px);
+}
+
+#questions-list .ui-tile-box-controls .ml-2
+{
+    /* Targeting the second button group */
+    margin-top: var(--spt-spacing-xs, 8px); /* Add top margin */
+    margin-left: 0 !important; /* Override default ml-2 for column layout */
+}
+
+/* Подсветка перемещенного вопроса */
+#questions-list .ui-tile-box.moved-highlight
+{
+    background-color: rgba(82, 179, 217, 0.1);
+    border-color: rgba(82, 179, 217, 0.5);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Стили для drag and drop */
+#questions-list .ui-tile-box.dragging
+{
+    opacity: 0.5;
+    cursor: move !important;
+}
+
+#questions-list .ui-tile-box.drag-over
+{
+    border-top: 3px solid rgba(82, 179, 217, 0.8);
+    border-top-style: dashed;
+}
+
+#questions-list .ui-tile-box[draggable="true"]
+{
+    user-select: none;
+}
+
+/* Индикаторы скроллинга во время drag */
+.drag-scroll-indicator
+{
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10000;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    background: rgba(82, 179, 217, 0.9);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 80px;
+}
+
+.drag-scroll-indicator.show
+{
+    opacity: 1;
+}
+
+.drag-scroll-indicator.top
+{
+    top: 20px;
+}
+
+.drag-scroll-indicator.bottom
+{
+    bottom: 20px;
+}
+
+.drag-scroll-indicator::before
+{
+    content: '↑';
+    font-size: 24px;
+    line-height: 1;
+}
+
+.drag-scroll-indicator.bottom::before
+{
+    content: '↓';
+}
+
+/* Вспомогательный элемент для отслеживания позиции мыши (не используется, но оставлен для совместимости) */
+.drag-mouse-trapper
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+    pointer-events: none;
+    display: none;
+}
+
+/* Fix: предотвращаем выступание .ui-btn-text-inner за границы кнопки */
+#questions-list .ui-btn.--air {
+    overflow: hidden;
+}
+
+/* Стили для превью вопроса */
+.question-preview-trigger
+{
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    margin-left: 8px;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+.question-preview-icon
+{
+    color: #999;
+    transition: color 0.2s ease;
+    flex-shrink: 0;
+}
+
+.question-preview-trigger:hover .question-preview-icon
+{
+    color: #52b3d9;
+}
+
+/* Ограничение длины заголовка вопроса */
+#questions-list .ui-tile-box-title
+{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    max-width: 100%;
+}
+
+#questions-list .ui-tile-box-title-text
+{
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: calc(100% - 30px);
+}
+
+/* Приглушенный стиль для типа вопроса */
+.question-type-label
+{
+    opacity: 0.7;
+    font-weight: 400;
+}
+
+.question-preview-tooltip
+{
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 10px);
+    transform: translateX(-50%);
+    z-index: 1000;
+    width: 650px;
+    max-width: 90vw;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    padding: 12px 16px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.question-preview-trigger:hover .question-preview-tooltip
+{
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+/* Стрелка tooltip */
+.question-preview-tooltip::after
+{
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 8px solid transparent;
+    border-top-color: #fff;
+}
+
+.question-preview-tooltip::before
+{
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 9px solid transparent;
+    border-top-color: #e0e0e0;
+}
+
+.question-preview-content
+{
+    max-height: 300px;
+    overflow-y: auto;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #333;
+    word-wrap: break-word;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+
+/* Скроллбар для превью */
+.question-preview-content::-webkit-scrollbar
+{
+    width: 6px;
+}
+
+.question-preview-content::-webkit-scrollbar-track
+{
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.question-preview-content::-webkit-scrollbar-thumb
+{
+    background: #ccc;
+    border-radius: 3px;
+}
+
+.question-preview-content::-webkit-scrollbar-thumb:hover
+{
+    background: #999;
+}
+
+/* Позиционирование стрелки при смещении tooltip */
+.question-preview-tooltip.position-left::after,
+.question-preview-tooltip.position-left::before
+{
+    left: 20px;
+    transform: none;
+}
+
+.question-preview-tooltip.position-right::after,
+.question-preview-tooltip.position-right::before
+{
+    left: auto;
+    right: 20px;
+    transform: none;
+}
+
+/* Позиционирование снизу (когда сверху не помещается) */
+.question-preview-tooltip.position-bottom::after
+{
+    top: auto;
+    bottom: 100%;
+    border: 8px solid transparent;
+    border-bottom-color: #fff;
+    border-top-color: transparent;
+}
+
+.question-preview-tooltip.position-bottom::before
+{
+    top: auto;
+    bottom: 100%;
+    border: 9px solid transparent;
+    border-bottom-color: #e0e0e0;
+    border-top-color: transparent;
+}
+
+/* Стили для блоков кода в превью */
+.question-preview-content .code-block
+{
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    padding: 6px 10px;
+    border-radius: 4px;
+    margin: 8px 0;
+    overflow-x: auto;
+    font-family: "Consolas", "Monaco", "Courier New", monospace;
+    font-size: 11px;
+    line-height: 0.7;
+    white-space: pre;
+}
+
+.question-preview-content .code-block code
+{
+    background: none;
+    padding: 0;
+    color: inherit;
+    font-size: inherit;
+}
+
+.question-preview-content .inline-code
+{
+    background-color: #f0f0f0;
+    color: #c7254e;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: "Consolas", "Monaco", "Courier New", monospace;
+    font-size: 12px;
+}
+
+.question-preview-content strong
+{
+    font-weight: 600;
+    color: #333;
+}
+
+.question-preview-content em
+{
+    font-style: italic;
+}
+
+.question-preview-content p
+{
+    margin: 0 0 8px 0;
+}
+
+.question-preview-content p:last-child
+{
+    margin-bottom: 0;
+}
+
+/* Спойлер для кода */
+.question-preview-content .code-spoiler
+{
+    margin: 8px 0;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.question-preview-content .code-spoiler summary
+{
+    padding: 8px 12px;
+    background: #f5f5f5;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 600;
+    color: #666;
+    user-select: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.question-preview-content .code-spoiler summary:hover
+{
+    background: #eee;
+}
+
+.question-preview-content .code-spoiler summary::before
+{
+    content: '▶';
+    font-size: 8px;
+    transition: transform 0.2s;
+}
+
+.question-preview-content .code-spoiler[open] summary::before
+{
+    transform: rotate(90deg);
+}
+
+.question-preview-content .code-spoiler summary::-webkit-details-marker
+{
+    display: none;
+}
+
+.question-preview-content .code-spoiler .code-block
+{
+    margin: 0;
+    border-radius: 0;
+    max-height: 200px;
+    overflow-y: auto;
+}
+

@@ -1,0 +1,28 @@
+<?php
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_TITLE'] = 'Вопросы теста';
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_BACK_TO_LIST'] = 'Назад к списку';
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_SETTINGS'] = 'Настройки теста';
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_ADD_QUESTION'] = 'Добавить вопрос';
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_NO_QUESTIONS'] = 'В этом тесте пока нет вопросов. Нажмите "Добавить вопрос" чтобы создать первый.';
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_EDIT_QUESTION'] = 'Редактировать';
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_DELETE_QUESTION'] = 'Удалить';
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_MOVE_UP'] = 'Вверх';
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_MOVE_DOWN'] = 'Вниз';
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_HAS_IMAGE'] = '📷 Есть изображение';
+
+// Обязательный вопрос
+$MESS['SMART_PERF_TESTING_QUESTION_IS_REQUIRED'] = 'Обязательный';
+$MESS['SMART_PERF_TESTING_QUESTION_TOGGLE_REQUIRED'] = 'Отметить как обязательный вопрос';
+$MESS['SMART_PERF_TESTING_QUESTION_REQUIRED_BTN'] = 'Обяз.';
+
+// JavaScript сообщения
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_JS_DELETE_CONFIRM'] = 'Вы уверены, что хотите удалить этот вопрос?';
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_JS_DELETE_CONFIRM_TITLE'] = 'Подтверждение удаления';
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_JS_SORT_UPDATED'] = 'Порядок вопросов сохранен';
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_JS_SORT_UPDATE_ERROR'] = 'Ошибка обновления сортировки';
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_JS_QUESTION_DELETED'] = 'Вопрос удален';
+$MESS['SMART_PERF_TESTING_TESTING_EDIT_JS_DELETE_ERROR'] = 'Ошибка удаления вопроса';
+$MESS['SMART_PERF_TESTING_QUESTION_MARKED_REQUIRED'] = 'Вопрос отмечен как обязательный';
+$MESS['SMART_PERF_TESTING_QUESTION_UNMARKED_REQUIRED'] = 'Вопрос больше не обязательный';
+$MESS['SMART_PERF_TESTING_QUESTION_TOGGLE_ERROR'] = 'Ошибка изменения статуса вопроса';
+

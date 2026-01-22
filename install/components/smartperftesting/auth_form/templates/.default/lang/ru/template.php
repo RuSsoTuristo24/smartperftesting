@@ -1,0 +1,21 @@
+<?php
+$MESS['SPT_AUTH_FORM_CODE_SENT_TO_CHAT'] = 'Код подтверждения отправлен в ваш чат.';
+$MESS['SPT_AUTH_FORM_MANUAL_REGISTRATION_REQUIRED'] = 'Требуется ручная регистрация. Пожалуйста, введите ваши данные.';
+$MESS['SMART_PERF_TESTING_GENERAL_ERROR_CLIENT_SIDE'] = 'Произошла непредвиденная ошибка. Пожалуйста, попробуйте еще раз.';
+$MESS['SPT_AUTH_FORM_TITLE'] = 'Авторизация';
+$MESS['SPT_AUTH_FORM_PROMPT'] = 'Пожалуйста, введите ваш ID на КП для идентификации.';
+$MESS['SPT_AUTH_FORM_EXTERNAL_ID_PLACEHOLDER'] = 'ID на КП';
+$MESS['SPT_AUTH_FORM_LOGIN_BUTTON'] = 'Войти';
+$MESS['SPT_AUTH_FORM_2FA_PROMPT'] = 'Пожалуйста, введите код подтверждения из вашего чата.';
+$MESS['SPT_AUTH_FORM_CODE_PLACEHOLDER'] = 'Код подтверждения';
+$MESS['SPT_AUTH_FORM_CHECK_CODE_BUTTON'] = 'Проверить код';
+$MESS['SPT_AUTH_FORM_GENERATE_NEW_CODE_BUTTON'] = 'Получить новый код';
+$MESS['SPT_AUTH_FORM_REGISTER_TITLE'] = 'Регистрация';
+$MESS['SPT_AUTH_FORM_NAME_PLACEHOLDER'] = 'Имя';
+$MESS['SPT_AUTH_FORM_LAST_NAME_PLACEHOLDER'] = 'Фамилия';
+$MESS['SPT_AUTH_FORM_EMAIL_PLACEHOLDER'] = 'Email';
+$MESS['SPT_AUTH_FORM_REGISTER_BUTTON'] = 'Зарегистрироваться';
+$MESS['SPT_AUTH_FORM_GREETING'] = 'Здравствуйте, #USER_NAME#!';
+$MESS['SPT_AUTH_FORM_GO_TO_TESTS'] = 'Перейти к тестам';
+$MESS['SPT_AUTH_FORM_LOGOUT'] = 'Выйти';
+$MESS['SPT_AUTH_FORM_USER_ID_LABEL'] = 'Пользователь ID: #ID#';

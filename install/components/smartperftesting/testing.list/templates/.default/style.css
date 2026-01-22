@@ -1,0 +1,62 @@
+.profile-block,
+.test-list {
+    gap: 1em;
+}
+
+.test-list > div {
+    padding: 0;
+}
+.test-list {
+    --bs-gutter-x: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Адаптивная ширина колонок */
+@media (max-width: 575.98px) {
+    .test-list > .col-12 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 991.98px) {
+    .test-list > .col-sm-6 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+@media (min-width: 992px) {
+    .test-list > .col-lg-4 {
+        flex: 0 0 calc(33.333% - 0.75rem);
+        max-width: calc(33.333% - 0.75rem);
+    }
+}
+.ui-box-content {
+    gap: 1em;
+    display: flex;
+    flex-direction: column;
+}
+.ui-box-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+.ui-text.--success {
+    color: var(--ui-color-accent-main-success);
+}
+.ui-text.--danger {
+    color: var(--ui-color-red-solid);
+}
+
+/* Улучшенный стиль карточек для лучшего распределения пространства */
+.test-list .ui-box {
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.test-list .ui-box:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+

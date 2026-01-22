@@ -1,0 +1,11 @@
+DROP TABLE IF EXISTS smart_perf_testing_question_status;
+DROP TABLE IF EXISTS smart_perf_testing_user_answer;
+DROP TABLE IF EXISTS smart_perf_testing_attempt;
+DROP TABLE IF EXISTS smart_perf_testing_option;
+DROP TABLE IF EXISTS smart_perf_testing_question;
+DROP TABLE IF EXISTS smart_perf_testing_test;
+DROP TABLE IF EXISTS smart_perf_testing_external_user;
+DROP TABLE IF EXISTS smart_perf_testing_auth_code;
+DROP TABLE IF EXISTS smart_perf_testing_user_test_quota;
+DROP TABLE IF EXISTS smart_perf_testing_quota_reset_log;
+DROP TABLE IF EXISTS smart_perf_testing_rate_limit;

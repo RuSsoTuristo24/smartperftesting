@@ -1,0 +1,168 @@
+/* CSS-переменные для единообразия стилей во всем модуле */
+:root {
+    /* Spacing (отступы) */
+    --spt-spacing-xs: 8px;
+    --spt-spacing-sm: 12px;
+    --spt-spacing-md: 16px;
+    --spt-spacing-lg: 24px;
+    --spt-spacing-xl: 36px;
+    --spt-spacing-xxl: 48px;
+    
+    /* Border radius (скругления) */
+    --spt-radius-sm: 4px;
+    --spt-radius-md: 8px;
+    --spt-radius-lg: 12px;
+    
+    /* Colors (цвета) */
+    --spt-color-bg-primary: #6610f2;
+    --spt-color-bg-white: #ffffff;
+    --spt-color-border-light: rgba(148, 163, 184, 0.15);
+    --spt-color-border-medium: #e0e0e0;
+    --spt-color-shadow-light: rgba(15, 23, 42, 0.06);
+    --spt-color-text-primary: #0f172a;
+    --spt-color-text-secondary: #64748b;
+    --spt-color-text-muted: #94a3b8;
+    
+    /* Container */
+    --spt-container-max-width: 1360px;
+    
+    /* Typography */
+    --spt-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.spt-layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--spt-color-bg-primary);
+    font-family: var(--spt-font-family);
+}
+
+.spt-main {
+    flex: 1 0 auto;
+    display: flex;
+    align-items: center;
+}
+
+.spt-main-inner {
+    /* Общая ширина контента для всех страниц модуля */
+    max-width: var(--spt-container-max-width);
+    width: 100%;
+    /* Центрирование карточки в доступном пространстве */
+    margin: var(--spt-spacing-sm) auto;
+    /* Умеренные отступы: достаточно воздуха, но не слишком пусто на коротких экранах */
+    padding: var(--spt-spacing-xl) var(--spt-spacing-lg) var(--spt-spacing-xxl);
+    background-color: var(--spt-color-bg-white);
+    border-radius: var(--spt-radius-md);
+    box-shadow: 0 4px 12px var(--spt-color-shadow-light);
+    border: 1px solid var(--spt-color-border-light);
+    /* Минимальная высота блока для единообразного отображения всех страниц */
+    min-height: 60vh;
+}
+
+.spt-footer {
+    flex-shrink: 0;
+    border-top: 1px solid #dde7f3;
+    background-color: #f5f9ff;
+}
+
+.spt-footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 24px;
+    text-align: right;
+}
+
+.spt-footer-text {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* Дополнительные UI-элементы, которые можно использовать в шаблонах компонентов */
+
+.spt-section-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--spt-color-text-primary);
+    margin-bottom: var(--spt-spacing-md);
+}
+
+.spt-subtitle {
+    font-size: 14px;
+    color: var(--spt-color-text-secondary);
+    margin-bottom: 20px;
+}
+
+/* Утилитарные классы для отступов */
+.spt-mb-xs { margin-bottom: var(--spt-spacing-xs); }
+.spt-mb-sm { margin-bottom: var(--spt-spacing-sm); }
+.spt-mb-md { margin-bottom: var(--spt-spacing-md); }
+.spt-mb-lg { margin-bottom: var(--spt-spacing-lg); }
+.spt-mb-xl { margin-bottom: var(--spt-spacing-xl); }
+
+.spt-mt-xs { margin-top: var(--spt-spacing-xs); }
+.spt-mt-sm { margin-top: var(--spt-spacing-sm); }
+.spt-mt-md { margin-top: var(--spt-spacing-md); }
+.spt-mt-lg { margin-top: var(--spt-spacing-lg); }
+
+.spt-p-sm { padding: var(--spt-spacing-sm); }
+.spt-p-md { padding: var(--spt-spacing-md); }
+.spt-p-lg { padding: var(--spt-spacing-lg); }
+
+/* Утилиты для отображения */
+.spt-hidden { display: none; }
+.spt-visible { display: block; }
+
+/* Утилиты для границ */
+.spt-border-bottom { border-bottom: 1px solid var(--spt-color-border-light); }
+
+/* Утилиты для текста */
+.spt-text-sm { font-size: 0.9rem; color: var(--spt-color-text-muted); }
+
+/* Общий класс карточки */
+.spt-card {
+    background-color: var(--spt-color-bg-white);
+    border: 1px solid var(--spt-color-border-medium);
+    border-radius: var(--spt-radius-md);
+    box-shadow: 0 2px 5px var(--spt-color-shadow-light);
+    padding: var(--spt-spacing-sm);
+    margin-bottom: var(--spt-spacing-md);
+}
+
+.spt-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 500;
+    background-color: rgba(59, 130, 246, 0.08);
+    color: #1d4ed8;
+}
+
+.spt-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: none;
+    background: linear-gradient(135deg, #008dd2, #00c1ff);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: box-shadow 0.15s ease, transform 0.1s ease, opacity 0.15s ease;
+}
+
+.spt-btn-primary:hover {
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.35);
+    transform: translateY(-1px);
+    opacity: 0.96;
+}
+
+.spt-btn-primary:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.3);
+}
+

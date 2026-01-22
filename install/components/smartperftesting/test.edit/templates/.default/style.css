@@ -1,0 +1,98 @@
+#test-name-block,
+#test-description-block
+{
+    background-color: #f8f8f8; /* Более светлый фон для выделения */
+}
+
+/* Отступы между блоками формы */
+.ui-form-row
+{
+    margin-bottom: var(--spt-spacing-sm, 12px); /* Уменьшаем стандартный отступ */
+}
+
+.ui-form-row:last-child
+{
+    margin-bottom: 0; /* Убираем отступ у последнего элемента в карточке */
+}
+
+/* Тонкие разделители между логическими блоками настроек */
+.ui-form-separator
+{
+    border-top: 1px solid var(--spt-color-border-medium, #e0e0e0);
+    margin: var(--spt-spacing-sm, 12px) 0;
+}
+
+/* Убираем лишние отступы, которые могут быть от ui-form-section */
+.ui-form-section
+{
+    padding: 0;
+}
+
+.ui-form-section-content
+{
+    padding: 0;
+}
+
+/* Полная ширина для полей ввода */
+.ui-form-field .ui-ctl-full-width
+{
+    width: 100%;
+}
+
+/* Стилизация полей ввода для числовых значений */
+.ui-ctl-textbox .custom-number-input
+{
+    border: 1px solid #c6c6c6; /* Немного более выраженная граница */
+    border-radius: var(--spt-radius-sm, 4px); /* Скругленные углы */
+    padding: var(--spt-spacing-xs, 8px) var(--spt-spacing-sm, 12px); /* Увеличенные отступы */
+    font-size: 1rem; /* Стандартный размер шрифта */
+    height: auto; /* Автоматическая высота */
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075); /* Внутренняя тень */
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out; /* Плавный переход */
+    width: 100px; /* Фиксированная ширина для полей */
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.ui-ctl-textbox .custom-number-input:focus
+{
+    border-color: #80bdff;
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, .25);
+}
+
+/* Автоматическое растяжение textarea для описания */
+#test-description
+{
+    overflow-y: hidden !important; /* Скрываем полосу прокрутки и предотвращаем фиксированную высоту */
+    resize: vertical;
+    min-height: 60px; /* Минимальная высота для 2-3 строк */
+    box-sizing: border-box;
+    padding: var(--spt-spacing-xs, 8px);
+    width: 100%;
+    height: auto !important; /* Убираем фиксированную высоту */
+}
+
+/* Размещение текста "Активен (доступен для прохождения)" правее чекбокса */
+.ui-ctl-checkbox label.ui-ctl-label-ext
+{
+    display: flex;
+    align-items: center; /* Выравнивание по центру */
+}
+
+.ui-ctl-checkbox label.ui-ctl-label-ext .ui-ctl-label-text
+{
+    margin-left: 5px; /* Отступ от чекбокса */
+}
+
+/* Отступ для формы от кнопки "Назад" */
+#test-form
+{
+    margin-top: 0; /* Убираем, так как карточки уже дают отступ */
+}
+
+/* Fix: предотвращаем выступание .ui-btn-text-inner за границы кнопки */
+.ui-btn.--air {
+    overflow: hidden;
+}
+

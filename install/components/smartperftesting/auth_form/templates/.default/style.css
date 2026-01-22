@@ -1,0 +1,57 @@
+.smart-perf-testing-auth-form {
+    /* Узкая форма авторизации по центру внутри общего контейнера */
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 1px solid var(--spt-color-border-medium, #e0e0e0);
+    border-radius: var(--spt-radius-md, 8px);
+    box-shadow: 0 4px 12px var(--spt-color-shadow-light, rgba(0, 0, 0, 0.05));
+    background-color: var(--spt-color-bg-white, #fff);
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.smart-perf-testing-auth-form form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spt-spacing-md, 15px);
+}
+
+.spt-2fa-section,
+.spt-manual-register-section {
+    margin-top: 25px;
+    padding-top: 25px;
+    border-top: 1px solid #eee;
+}
+
+.spt-2fa-section.spt-hidden,
+.spt-manual-register-section.spt-hidden {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+}
+
+/* Bitrix UI Notification overrides for alert type */
+.ui-notification.smartperftesting-alert .ui-notification-popup-container {
+    background-color: #fff3cd;
+    border-color: #ffeeba;
+    color: #856404;
+}
+.ui-notification.smartperftesting-alert .ui-notification-popup-close-btn {
+    color: #856404;
+}
+
+.ui-notification.smartperftesting-error .ui-notification-popup-container {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+.ui-notification.smartperftesting-error .ui-notification-popup-close-btn {
+    color: #721c24;
+}
+
+/* Fix: предотвращаем выступание .ui-btn-text-inner за границы кнопки */
+.smart-perf-testing-auth-form .ui-btn.--air {
+    overflow: hidden;
+}

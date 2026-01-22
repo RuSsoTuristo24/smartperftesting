@@ -1,0 +1,32 @@
+<?php
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_TITLE_EDIT'] = 'Редактирование вопроса';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_TITLE_CREATE'] = 'Создание вопроса';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_BACK_TO_LIST'] = 'Назад к списку вопросов';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_TEXT'] = 'Текст вопроса';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_TEXT_HINT'] = 'Текст Поддерживает форматирование Markdown';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_TYPE'] = 'Тип вопроса';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_TYPE_SINGLE'] = 'Одиночный выбор (SINGLE)';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_TYPE_MULTI'] = 'Множественный выбор (MULTI)';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_TYPE_FREE'] = 'Свободный ответ (FREE)';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_TYPE_HINT'] = 'SINGLE - пользователь выбирает один вариант. MULTI - пользователь выбирает несколько вариантов. FREE - пользователь вводит текст, проверяется через AI.';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_IS_REQUIRED'] = 'Обязательный вопрос';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_IS_REQUIRED_HINT'] = 'Обязательные вопросы всегда включаются в тест, даже при случайном выборе вопросов.';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_OPTIONS'] = 'Варианты ответов';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_OPTION_TEXT'] = 'Текст варианта';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_OPTION_CORRECT'] = 'Верный';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_OPTION_DELETE'] = 'Удалить ответ';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_OPTION_ADD'] = '+ Добавить вариант';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_REFERENCE_ANSWER'] = 'Эталонный ответ (для AI)';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_REFERENCE_ANSWER_PLACEHOLDER'] = 'Опишите, каким должен быть правильный ответ. AI будет использовать это для проверки.';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_REFERENCE_ANSWER_HINT'] = 'Этот текст будет использоваться AI для оценки ответа пользователя.';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_VALIDATION_RULES'] = 'Критерии проверки для вопроса (для AI)';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_VALIDATION_RULES_PLACEHOLDER'] = 'Опишите строгие критерии проверки для этого вопроса в формате чек-листа или JSON. LLM будет использовать их в первую очередь.';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_FIELD_VALIDATION_RULES_HINT'] = 'Эти правила будут использоваться AI как строгие критерии для оценки ответа пользователя, если они указаны.';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_BTN_SAVE'] = 'Сохранить';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_BTN_CANCEL'] = 'Отмена';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_JS_PLACEHOLDER'] = 'Введите текст вопроса с поддержкой Markdown...';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_JS_TEXT_REQUIRED'] = 'Пожалуйста, введите текст вопроса.';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_JS_SAVED'] = 'Вопрос сохранен!';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_JS_SAVE_ERROR_DEFAULT'] = 'Ошибка сохранения вопроса';
+$MESS['SMART_PERF_TESTING_QUESTION_EDIT_JS_OPTION_MIN_REQUIRED'] = 'Должен остаться хотя бы один вариант';
+

@@ -1,0 +1,22 @@
+<?php
+$MESS['SMART_PERF_TESTING_TAB_MAIN'] = 'Настройки';
+$MESS['SMART_PERF_TESTING_TAB_MAIN_TITLE'] = 'Основные настройки модуля';
+$MESS['SMART_PERF_TESTING_OPT_API_KEY'] = 'API ключ AI сервиса';
+$MESS['SMART_PERF_TESTING_OPT_LLM_URL'] = 'URL API (endpoint)';
+$MESS['SMART_PERF_TESTING_OPT_LLM_MODEL'] = 'Модель (например, gpt-4o)';
+$MESS['SMART_PERF_TESTING_OPT_LLM_TEMPERATURE'] = 'Temperature (креативность)';
+$MESS['SMART_PERF_TESTING_OPT_CHECK_MODE'] = 'Режим проверки ответов';
+$MESS['SMART_PERF_TESTING_OPT_CHECK_MODE_BATCH'] = 'Пакетная проверка (в конце)';
+$MESS['SMART_PERF_TESTING_OPT_CHECK_MODE_INSTANT'] = 'Мгновенная проверка (после каждого ответа)';
+$MESS['SMART_PERF_TESTING_OPT_PROMPT_SECTION'] = 'Системный промпт для проверки ответов';
+$MESS['SMART_PERF_TESTING_OPT_SYSTEM_PROMPT'] = 'Промпт для AI';
+$MESS['SMART_PERF_TESTING_OPT_PROMPT_FILE_PATH'] = 'Файл промпта';
+$MESS['SMART_PERF_TESTING_OPT_WEBHOOK_MESSAGE_SEND_URL'] = 'Webhook URL для отправки сообщений в Bitrix24';
+$MESS['SMART_PERF_TESTING_OPT_BOT_ID'] = 'ID бота для сообщений';
+$MESS['SMART_PERF_TESTING_OPT_CLIENT_ID'] = 'Client ID для вебхука сообщений';
+$MESS['SMART_PERF_TESTING_REPORT_USER_ANSWER_HIDDEN'] = 'Ответ пользователя скрыт настройками теста';
+$MESS['SMART_PERF_TESTING_OPT_ACCESS_SECTION'] = 'Права доступа и администраторы модуля';
+$MESS['SMART_PERF_TESTING_OPT_ADMIN_EXTERNAL_IDS'] = 'Внешние ID администраторов (EXTERNAL_ID)';
+$MESS['SMART_PERF_TESTING_OPT_ADMIN_EXTERNAL_IDS_HINT'] = 'Список EXTERNAL_ID через запятую, например: 1066848, 2000001. Пользователи с такими ID считаются администраторами модуля (даже без авторизации на портале).';
+$MESS['SMART_PERF_TESTING_OPT_ENABLE_DEBUG_LOG'] = 'Включить отладочное логирование модуля';
+$MESS['SMART_PERF_TESTING_OPT_ENABLE_DEBUG_LOG_HINT'] = 'При включении модуль будет записывать отладочные данные (вебхуки, ответы и т.п.) в файл /upload/wlog_bobot_3.txt. Используйте только на тестовых стендах.';
